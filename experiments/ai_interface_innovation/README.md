@@ -6,7 +6,7 @@ Does loading the Innovation Assistant skill measurably change what an AI agent p
 
 ## Setup
 
-- **Task** (identical for both agents): "What interface innovations are still possible for AI agents?" seeded with a published article arguing that chat boxes are the wrong interface for agentic AI ([input/input_article_zh.md](./input/input_article_zh.md), [English version](./input/input_article_en.md)).
+- **Task** (identical for both agents): "What interface innovations are still possible for AI agents?" seeded with a published article arguing that chat boxes are the wrong interface for agentic AI ([original publication](https://yage.ai/share/chat-box-illusion-agent-interface-20260710.html); repo copies: [input/input_article_zh.md](./input/input_article_zh.md), [English version](./input/input_article_en.md)).
 - **Baseline agent**: Claude Opus, given the article and the task, free to structure the analysis however it likes. Wrote [report_baseline.md](./report_baseline.md).
 - **Skill agent**: Claude Opus, same article, same task, same tool access (including web search), plus the instruction to load and follow this repo's skill files. Wrote [report_with_skill.md](./report_with_skill.md).
 - **Controls**: same model, same day, same input material, same output language (Chinese), symmetric prompts except for the skill instruction. Neither agent saw the other's output. Human-in-the-loop nodes were simulated: the skill agent recorded explicit assumptions in place of user answers, as the skill requires.

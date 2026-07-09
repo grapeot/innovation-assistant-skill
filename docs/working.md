@@ -15,6 +15,6 @@
 
 ## Lessons Learned
 
-- LLM "random selection" is not random: the executor picked combinations it liked until told to use a seeded programmatic RNG. The skill now mandates seed recording; treat any unseeded "random round" in a report as not run.
+- LLM "random selection" is not random: the executor itself flagged that a model asked to "pick randomly" will pick what looks good, proactively used a seeded programmatic RNG, and recommended making it mandatory. The skill now mandates seed recording; treat any unseeded "random round" in a report as not run.
 - The skill's process overhead is real (~2× tokens/time vs. baseline on the same task). Worth it when the deliverable is innovation candidates; overkill for "explain this landscape" asks. The router should keep sending survey-type questions away from the pipelines.
 - When the input material argues for a specific solution, the demotion-to-precedent move (now codified) is what keeps the run from just re-deriving the input. Watch for passion attached to the demoted solution.
